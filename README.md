@@ -1,6 +1,6 @@
 <sub>[charbelnahra](https://github.com/charbelnahra/charbelnahra)/README.md</sub>
 
-# Hi, I'm Charbel Nahra 👋
+# Hi, I'm Charbel YOUSSEF NAHRA 👋
 
 I am a Computer Science graduate pursuing a Master's degree at Lebanese University — Faculty of Sciences I, Hadath, passionate about full-stack development, web and mobile applications, and building practical software solutions while continuously improving my technical skills.
 
