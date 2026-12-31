@@ -6,26 +6,32 @@ I am a Computer Science graduate pursuing a Master's degree at Lebanese Universi
 
 ## 💼 Professional Experience
 
-**Software Development Intern — TechTalks**
+### Full Stack Development Intern — CodeAlpha
+*Remote | Dec 2026 – Jan 2027*
+
+- Developed two full-stack applications: **SHTERI**, an e-commerce platform, and **Workify**, a collaborative project management platform.
+- Designed and implemented RESTful APIs, authentication, database operations, and core application features using React.js, Next.js, Node.js, Express.js, PostgreSQL, and Prisma ORM.
+- Built responsive user interfaces and integrated frontend components with backend services, implementing features such as shopping cart, order management, task management, and real-time updates using WebSockets.
+- Used Git and GitHub for version control, testing, debugging, and application development.
+
+### Software Development Intern — TechTalks
+*Lebanon | Aug 2026 – Oct 2026*
 
 - Collaborated with the development team to build and improve a student housing platform using Next.js, React, TypeScript, and Tailwind CSS.
-- Developed and refined responsive user interfaces, dashboards, and role-specific features for students, property owners, and administrators.
+- Developed responsive interfaces, dashboards, and role-specific features for students, property owners, and administrators.
 - Contributed to backend functionality, database migrations, and email notification integration using Resend.
-- Performed frontend and backend testing, identified bugs, and helped troubleshoot issues to improve application reliability and user experience.
-- Used Git and GitHub for version control and collaborated with team members throughout the software development process.
+- Performed frontend and backend testing, troubleshooting, and debugging to improve application reliability and user experience.
 
 ## 🛠️ Technical Skills
 
-**Languages:** Python, JavaScript, TypeScript, PHP, Java, C, SQL, HTML, CSS
-
-**Frameworks & Libraries:** React.js, Next.js, Node.js, Express.js, Tailwind CSS, React Router, TanStack React Query
-
-**Databases & ORM:** PostgreSQL, MySQL, Supabase, Prisma ORM
-
-**Tools & Platforms:** Git, GitHub, Jira, Postman, Prisma Studio, Android Studio, Vercel, Railway
-
-**Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming, RESTful APIs, CRUD Operations, Authentication & Authorization, JWT, Role-Based Access Control, Database Management, Responsive UI Development, Inventory Management, Quality Assurance and Testing
-
+- **Languages:** Arabic (Native), French (Fluent), English (Fluent)
+- **Programming:** Python, JavaScript, TypeScript, PHP, Java, C, HTML, CSS
+- **Frontend:** React.js, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST API Development, JWT Authentication, Middleware
+- **Databases & ORM:** PostgreSQL, MySQL, Prisma ORM
+- **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming
+- **DevOps & Tools:** Docker, Linux, Jenkins, GitHub Actions, CI/CD, Git, GitHub, Jira, Android Studio
+  
 ## 🚀 Featured Projects
 
 ### 🛍️ Shteri — Full-Stack E-Commerce Platform
@@ -53,14 +59,47 @@ A modern online shopping platform offering a seamless experience for discovering
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="35" height="35" alt="Express.js"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="35" height="35" alt="Prisma"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="35" height="35" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="35" height="35" alt="Supabase"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35" height="35" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
 </p>
 
 **Repository:** [View Shteri on GitHub](https://github.com/charbelnahra/shteri)
 
-**Live Website:** [Visit Shteri](https://shteri-commerce.vercel.app)
+**Live Website:** [Visit Shteri](https://shteri-store.vercel.app)
+
+---
+
+### 📋 Workify — Full-Stack Project Management Platform
+
+A collaborative project management platform designed to streamline team workflows, task organization, and project tracking. Provides shared workspaces where project owners and members can manage tasks, collaborate, and monitor progress in real time.
+
+- Implemented user registration, login, authentication, and secure session management.
+- Developed project creation, editing, deletion, and member management with role-based access control.
+- Built interactive task boards with To Do, In Progress, and Done columns, including drag-and-drop task organization.
+- Implemented task assignment, priorities, due dates, descriptions, and status management.
+- Developed task labels, comments, subtasks, and checklists to improve task organization.
+- Implemented task dependencies and calendar views for tracking deadlines and project progress.
+- Built real-time updates and notifications using WebSockets, including task assignments and project activity.
+- Developed RESTful APIs and managed relational database operations using Prisma ORM and PostgreSQL.
+- Implemented responsive interfaces and dark mode to provide a consistent experience across devices.
+
+**Tech Stack:**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="35" height="35" alt="Next.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="35" height="35" alt="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="35" height="35" alt="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="35" height="35" alt="Tailwind CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="35" height="35" alt="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="35" height="35" alt="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="35" height="35" alt="Prisma"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35" height="35" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
+</p>
+
+**Repository:** [View Workify on GitHub](https://github.com/charbelnahra/Workify)
+
+**Live Website:** [Visit Workify](YOUR_LIVE_DEMO_URL)
 
 ---
 
@@ -84,7 +123,7 @@ A platform connecting students with property owners, helping students browse, se
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" height="35" alt="GitHub"/>
 </p>
 
-**Repository:** [View Maskanny on GitHub](https://github.com/marlenh076/techtalks-maskanny)
+**Repository:** [View Maskanny on GitHub](https://github.com/charbelnahra/Maskanny)
 
 ---
 
